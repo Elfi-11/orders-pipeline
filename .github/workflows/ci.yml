@@ -3,7 +3,7 @@ name: ci
 on:
   pull_request: # à chaque Pull Request
   push:
-  branches: [main] # et à chaque fusion sur main
+    branches: [main] # et à chaque fusion sur main
 
 jobs:
   quality:
