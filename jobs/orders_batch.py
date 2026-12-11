@@ -7,6 +7,7 @@ Usage :
     spark-submit --py-files orders_app.zip jobs/orders_batch.py --input data/orders.jsonl
 """
 from __future__ import annotations
+
 import argparse
 import json
 
