@@ -1,4 +1,4 @@
-# orders-pipeline By Marina Estanco Master EISI EID 
+# orders-pipeline By Marina Estanco 
 
 ## 1. Objectif et responsable
 <!-- Que fait ce pipeline, en une phrase ? Qui contacter en cas de problème ? -->
